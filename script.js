@@ -11,8 +11,16 @@ btn.addEventListener("click",()=>{
     
         let studentName = document.querySelector(".student-name").value;
 
-         document.querySelector(".name-val").innerText = studentName;
+        if(!isNaN(studentName)){
+          alert("Enter valid name!");
+         document.querySelector(".name-val").innerText = "---";
+          totalMarks.innerHTML = "----";
+          averageMarks.innerHTML = "----";
+          document.querySelector(".result-val").innerText = "---";
 
+        }else{
+         document.querySelector(".name-val").innerText = studentName;
+        }
         
 
         let s1 = document.querySelector(".subject-1").value;
@@ -51,12 +59,22 @@ btn.addEventListener("click",()=>{
 
       
           
+          if(Number(s1)<35 || Number(s2)<35 || Number(s3)<35){
+            alert("You failed!");
+          averageMarks.innerHTML = "-----";
+          document.querySelector(".result-val").innerText = "Fail" + " ❌";
+
+
+            
+
+          }else{
 
           if(avgMarks>35){
             document.querySelector(".result-val").innerText = "Pass" + " ✅";
           }else{
             document.querySelector(".result-val").innerText = "Fail" + " ❌";
           }
+        }
         }
 
 
