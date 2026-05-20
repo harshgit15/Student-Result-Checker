@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h1>Student Result Checker</h1>
+
+      
+
+            <label for="name">Enter student name</label>
+            <input type="text" id="name" class="student-name"><br>
+
+            <label for="subject-1">Enter Subject-1 marks</label>
+            <input type="number" id="subject-1" class="subject-1"><br>
+
+             <label for="subject-2">Enter Subject-2 marks</label>
+            <input type="number" id="subject-2" class="subject-2"><br>
+
+             <label for="subject-3">Enter Subject-3 marks</label>
+            <input type="number" id="subject-3" class="subject-3"><br>
+
+            <button>Check Result</button>
+
+            <div class="result-card">
+                 
+                <div class="result-header">
+                    <hr> <span>Result</span> <hr>
+                </div>
+
+                 <div class="name">
+                    <h3 class="name-txt">Name:</h3>
+                    <h3 class="name-val">Not entered</h3>
+                </div>
+
+                   <div class="total-marks">
+                    <h3 class="marks-txt">Total marks:</h3>
+                    <h3 class="marks-val">00</h3>
+                </div>
+
+                   <div class="avg-marks">
+                    <h3 class="avg-marks-txt">Percentage:</h3>
+                    <h3 class="avg-marks-val">00</h3>
+                </div>
+
+                   <div class="result">
+                    <h3 class="result-txt">Result:</h3>
+                    <h3 class="result-val">Pending</h3>
+                </div>
+
+            </div>
+
+     
+        <p>💡Passing criteria: Average marks must be greater than 35.</p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
